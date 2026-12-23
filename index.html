@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>METHALOX SYSTEMS AG — ARES-1 Mars-Syntheseanlage</title>
+  <meta name="description" content="Methalox Systems AG entwickelt schlüsselfertige ARES-1 Syntheseanlagen zur autonomen Gewinnung von flüssigem Methan (LCH₄) und Sauerstoff (LOX) auf der Marsoberfläche.">
+  <link rel="stylesheet" href="assets/site.css?v=22">
+  <link rel="stylesheet" href="assets/tailwind.css?v=1">
+</head>
+<body>
+  <header class="site-header">
+    <a href="#overview" id="brand-home-link" onclick="showPage('page-overview'); return false;"><svg class="crest" viewBox="0 0 100 100" aria-hidden="true"><path fill-rule="evenodd" fill="#0A0A0A" d="M90.6 47.7L90.6 60.3L81.4 60.7L80.0 65.8L87.8 70.8L81.4 81.8L73.3 77.5L69.5 81.3L73.8 89.4L62.8 95.8L57.8 88.0L52.7 89.4L52.3 98.6L39.7 98.6L39.3 89.4L34.2 88.0L29.2 95.8L18.2 89.4L22.5 81.3L18.7 77.5L10.6 81.8L4.2 70.8L12.0 65.8L10.6 60.7L1.4 60.3L1.4 47.7L10.6 47.3L12.0 42.2L4.2 37.2L10.6 26.2L18.7 30.5L22.5 26.7L18.2 18.6L29.2 12.2L34.2 20.0L39.3 18.6L39.7 9.4L52.3 9.4L52.7 18.6L57.8 20.0L62.8 12.2L73.8 18.6L69.5 26.7L73.3 30.5L81.4 26.2L87.8 37.2L80.0 42.2L81.4 47.3ZM19.0 54a27.0 27.0 0 1 0 54.0 0a27.0 27.0 0 1 0 -54.0 0Z"/><g transform="translate(54 46) rotate(38) scale(0.66)"><path fill="#F4EFE2" stroke="#F4EFE2" stroke-width="22" stroke-linejoin="miter" d="M0-60C16-34 20-10 16 22L32 44L30 62L12 48L-12 48L-30 62L-32 44L-16 22C-20-10-16-34 0-60Z"/><path fill="#0A0A0A" d="M0-60C16-34 20-10 16 22L32 44L30 62L12 48L-12 48L-30 62L-32 44L-16 22C-20-10-16-34 0-60Z"/><path fill="#E60000" d="M-2-46C-14-26-15-4-11 24L-11 42L-2 42ZM-18 28L-26 45L-26 52L-15 44Z"/><circle cx="2" cy="-14" r="7" fill="#F4EFE2"/></g></svg><span>METHALOX SYSTEMS AG</span><svg class="cross" viewBox="0 0 32 32" role="img" aria-label="Schweizerkreuz"><path fill="#E60000" d="M0 0h32v32H0z"/><path fill="#F4EFE2" d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z"/></svg></a>
+    <nav aria-label="Hauptnavigation" class="nav-desk">
+      <button type="button" onclick="showPage('page-overview')" id="tab-overview" class="site-nav-btn is-active">Übersicht</button><button type="button" onclick="showPage('page-blueprint')" id="tab-blueprint" class="site-nav-btn">ARES-1 Bauplan</button><button type="button" onclick="showPage('page-process')" id="tab-process" class="site-nav-btn">Prozess &amp; Chemie</button><button type="button" onclick="showPage('page-businessplan')" id="tab-businessplan" class="site-nav-btn">Investoren</button>
+      <button type="button" onclick="showPage('page-roadmap')" id="tab-roadmap" class="site-nav-btn founder"><span id="roadmap-nav-lock-icon" class="sr-only">🔒</span>Founder</button>
+    </nav>
+    <nav aria-label="Mobile Navigation" class="nav-mob">
+      <button type="button" onclick="showPage('page-overview')" id="mob-overview" class="site-nav-btn is-active">Übersicht</button><button type="button" onclick="showPage('page-blueprint')" id="mob-blueprint" class="site-nav-btn">ARES-1 Bauplan</button><button type="button" onclick="showPage('page-process')" id="mob-process" class="site-nav-btn">Prozess &amp; Chemie</button><button type="button" onclick="showPage('page-businessplan')" id="mob-businessplan" class="site-nav-btn">Investoren</button>
+      <button type="button" onclick="showPage('page-roadmap')" id="mob-roadmap" class="site-nav-btn founder"><span id="roadmap-mobile-lock-icon" class="sr-only">🔒</span>Founder</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="page-overview" class="page-content block">
+
+      <!-- HERO -->
+      <div class="hero">
+        <div class="pic"><img class="" src="assets/art/hero.svg" width="2028" height="2235" alt=""></div>
+        <div class="copy">
+          <p class="kick">Schweizer Raumfahrt-Infrastruktur <svg class="cross" viewBox="0 0 32 32" role="img" aria-label="Schweizerkreuz"><path fill="#E60000" d="M0 0h32v32H0z"/><path fill="#F4EFE2" d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z"/></svg></p>
+          <h1><span class="slogan">Treibstoff aus dem Mars.</span></h1>
+          <p class="sub">Methan &amp; Sauerstoff aus Boden und Atmosphäre.</p>
+          <p class="lead">ARES-1 · Mars Syntheseanlage. Rückflugtreibstoff aus subglazialem Eis und Marsatmosphäre — autonom erzeugt vor Ort.</p>
+          <div class="cta"><button type="button" class="btn" onclick="showPage('page-specs')">Technische Daten</button><button type="button" class="btn sec" onclick="showPage('page-businessplan')">Kapitalplan</button></div>
+        </div>
+      </div>
+
+      <!-- KENNZAHLEN-BAND: ZIELWERTE, KEINE MESSWERTE -->
+      <div class="telemetry">
+        <p>ZIELWERTE JE ARES-1 ANLAGE</p>
+        <dl>
+          <div><dt>CH₄-AUSSTOSS</dt><dd>275 <small>kg/Sol</small></dd></div>
+          <div><dt>O₂-AUSSTOSS</dt><dd>975 <small>kg/Sol</small></dd></div>
+          <div><dt>METHALOX GESAMT</dt><dd>1.250 <small>kg/Sol</small></dd></div>
+          <div><dt>LOX / LCH₄</dt><dd>3,55:1 <small>O/F</small></dd></div>
+          <div><dt>TROCKENMASSE AB ERDE</dt><dd>4.850 <small>kg</small></dd></div>
+        </dl>
+      </div>
+
+      <!-- SCHNITTZEICHNUNG -->
+      <div class="strip"><h2 class="ttl xl">Der rote Planet liefert.</h2></div>
+      <div class="bar"><span>SCHNITT A–A // SYMMETRISCHER GESAMTAUFRISS ARES-1 DEPOT &amp; BOHRSCHACHT</span><span>MASSSTAB 1:100 · ARCADIA PLANITIA</span></div>
+      <div class="tech"><div class="scroll">
+          <svg viewBox="0 0 1200 540" class="w-full min-w-[760px] h-auto block" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Monumentale Architektur-Schnittzeichnung der ARES-1 Mars-Syntheseanlage mit Raketen-Nutzlasthülle, Regolith-Schichten und subglazialer Eiskaverne">
+            <defs>
+              <!-- Feine Regolith-Körnung (Architektur-Schraffur) -->
+              <pattern id="regolithDots" width="18" height="14" patternUnits="userSpaceOnUse">
+                <circle cx="3" cy="4" r="0.8" fill="#0A0A0A" fill-opacity="0.45"/>
+                <circle cx="12" cy="10" r="0.7" fill="#0A0A0A" fill-opacity="0.35"/>
+                <circle cx="15" cy="3" r="0.5" fill="#0A0A0A" fill-opacity="0.3"/>
+              </pattern>
+              <!-- Feine diagonale Schnittschraffur für Fundament -->
+              <pattern id="concreteHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+                <line x1="0" y1="0" x2="0" y2="8" stroke="#0A0A0A" stroke-width="1.6" stroke-opacity="0.22"/>
+              </pattern>
+            </defs>
+
+            <!-- ZENTRALE SYMMETRIEACHSE -->
+            <line x1="600" y1="10" x2="600" y2="528" stroke="#0A0A0A" stroke-width="1.6" stroke-dasharray="8 5" stroke-opacity="0.38"/>
+
+            <!-- ==================== GEOLOGISCHE SCHICHTEN (VORSCHLAG E) ==================== -->
+            <!-- Obere Regolith-Schicht (Staub / Basaltkies) -->
+            <path d="M24 338 Q260 333 600 336 Q940 339 1176 335 L1176 368 Q900 371 600 368 Q300 365 24 369 Z" fill="#E60000"/>
+            <path d="M24 338 Q260 333 600 336 Q940 339 1176 335 L1176 368 Q900 371 600 368 Q300 365 24 369 Z" fill="url(#regolithDots)"/>
+
+            <!-- Mittlere Terrakotta-Sedimentschicht -->
+            <path d="M24 369 Q300 365 600 368 Q900 371 1176 368 L1176 398 Q880 395 600 398 Q320 401 24 397 Z" fill="#F2B705"/>
+
+            <!-- Untere Permafrost-Übergangsschicht -->
+            <path d="M24 397 Q320 401 600 398 Q880 395 1176 398 L1176 426 Q910 430 600 426 Q290 422 24 427 Z" fill="#E60000"/>
+            <path d="M24 397 Q320 401 600 398 Q880 395 1176 398 L1176 426 Q910 430 600 426 Q290 422 24 427 Z" fill="url(#regolithDots)"/>
+
+            <!-- Subglaziales Gletschereis (Schieferblau-Flachfarbe) -->
+            <path d="M24 427 Q290 422 600 426 Q910 430 1176 426 L1176 516 L24 516 Z" fill="#0A0A0A"/>
+            <!-- Feine Eisschicht-Horizontlinien -->
+            <line x1="24" y1="336" x2="1176" y2="336" stroke="#F4EFE2" stroke-width="2.4"/>
+            <path d="M24 369 Q300 365 600 368 Q900 371 1176 368" stroke="#0A0A0A" stroke-width="1.6" stroke-opacity="0.55"/>
+            <path d="M24 397 Q320 401 600 398 Q880 395 1176 398" stroke="#0A0A0A" stroke-width="1.6" stroke-opacity="0.55"/>
+            <path d="M24 427 Q290 422 600 426 Q910 430 1176 426" stroke="#0A0A0A" stroke-width="1.8"/>
+
+            <!-- Boden-Beschriftungen links/rechts -->
+            <text font-weight="700" x="32" y="326" font-family="Barlow Condensed" font-size="13.5" fill="#0A0A0A">DATUM 0.0 M · REGOLITH</text>
+            <text font-weight="700" x="32" y="446" font-family="Barlow Condensed" font-size="14.2" fill="#F4EFE2">SUBGLAZIALES GLETSCHEREIS (−1,8 M BIS −4,5 M)</text>
+
+            <!-- ==================== MONUMENTALER SYMMETRISCHER DEPOT-BAU (VORSCHLAG H) ==================== -->
+            <!-- Äußere Flanken-Stützmauern (links & rechts) -->
+            <polygon points="150,336 168,292 246,292 246,336" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="2.1"/>
+            <polygon points="1050,336 1032,292 954,292 954,336" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="2.1"/>
+
+            <!-- Haupt-Synthesehallen (Links: Extraktion & PEM · Rechts: Sabatier & Kryo) -->
+            <polygon points="246,336 286,212 528,212 528,336" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="3.9"/>
+            <polygon points="954,336 914,212 672,212 672,336" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="3.9"/>
+
+            <!-- Innere Struktur-Rahmen & Laufsteg-Ebenen -->
+            <line x1="274" y1="224" x2="528" y2="224" stroke="#0A0A0A" stroke-width="1.6"/>
+            <line x1="672" y1="224" x2="926" y2="224" stroke="#0A0A0A" stroke-width="1.6"/>
+            <line x1="256" y1="292" x2="528" y2="292" stroke="#0A0A0A" stroke-width="1.6" stroke-dasharray="3 2"/>
+            <line x1="672" y1="292" x2="944" y2="292" stroke="#F4EFE2" stroke-width="1.6" stroke-dasharray="3 2"/>
+
+            <!-- Linke Halle: CO2-Sorptionskolonnen & PEM-Hochdruckstack -->
+            <rect x="308" y="238" width="44" height="90" rx="14" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="2.1"/>
+            <rect x="366" y="246" width="38" height="82" rx="10" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="2.1"/>
+            <rect x="422" y="236" width="54" height="92" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="2.2"/>
+            <line x1="436" y1="236" x2="436" y2="328" stroke="#F2B705" stroke-width="1.6"/>
+            <line x1="449" y1="236" x2="449" y2="328" stroke="#F2B705" stroke-width="1.6"/>
+            <line x1="462" y1="236" x2="462" y2="328" stroke="#F2B705" stroke-width="1.6"/>
+            <text font-weight="700" x="358" y="200" text-anchor="middle" font-family="Barlow Condensed" font-size="14.2" fill="#0A0A0A">CO₂-SORPTION (30 BAR) · PEM-STACK</text>
+
+            <!-- Rechte Halle: Sabatier-Festbettreaktor & Pulsrohr-Kryokondensatoren -->
+            <rect x="724" y="236" width="54" height="92" fill="#E60000" stroke="#E60000" stroke-width="2.2"/>
+            <line x1="724" y1="260" x2="778" y2="260" stroke="#E60000" stroke-width="1.6" stroke-dasharray="2 2"/>
+            <line x1="724" y1="304" x2="778" y2="304" stroke="#E60000" stroke-width="1.6" stroke-dasharray="2 2"/>
+            <rect x="796" y="238" width="42" height="90" rx="14" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="2.1"/>
+            <rect x="850" y="238" width="42" height="90" rx="14" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="2.1"/>
+            <text font-weight="700" x="842" y="200" text-anchor="middle" font-family="Barlow Condensed" font-size="14.2" fill="#0A0A0A">SABATIER (400 °C) · PULSROHR-KRYO</text>
+
+            <!-- ==================== ZENTRALE 9-M-RAKETENHÜLLE (MONOLITH) ==================== -->
+            <!-- Aerodynamische Landestützen / Flanken -->
+            <polygon points="528,230 502,298 528,298" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="2.4"/>
+            <polygon points="672,230 698,298 672,298" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="2.4"/>
+
+            <!-- Schwerer schwarzer Außenkontur-Bogen der 9-m-Trägerrakete -->
+            <path d="M600 22 C554 58 532 120 532 186 L532 332 L668 332 L668 186 C668 120 646 58 600 22 Z" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="6.3"/>
+            <!-- Innere Tank- & Nutzlasthülle -->
+            <path d="M600 44 C568 74 554 122 554 180 L554 318 L646 318 L646 180 C646 122 632 74 600 44 Z" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="1.8"/>
+            <!-- LOX & LCH4 Haupttank-Markierungen im Rumpf -->
+            <rect x="568" y="138" width="64" height="58" rx="16" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="1.8"/>
+            <text font-weight="700" x="600" y="170" text-anchor="middle" font-family="Barlow Condensed" font-size="14.2" fill="#F4EFE2">LOX</text>
+            <text font-weight="700" x="600" y="184" text-anchor="middle" font-family="Barlow Condensed" font-size="12.0" fill="#F4EFE2">90,2 K</text>
+
+            <rect x="568" y="206" width="64" height="46" rx="12" fill="#E60000" stroke="#E60000" stroke-width="1.8"/>
+            <text font-weight="700" x="600" y="232" text-anchor="middle" font-family="Barlow Condensed" font-size="14.2" fill="#F4EFE2">LCH₄</text>
+            <text font-weight="700" x="600" y="244" text-anchor="middle" font-family="Barlow Condensed" font-size="12.0" fill="#F4EFE2">111,6 K</text>
+
+            <!-- Triebwerksdüsen-Silhouetten am Sockel -->
+            <polygon points="562,318 578,318 584,335 556,335" fill="#0A0A0A"/>
+            <polygon points="592,318 608,318 614,335 586,335" fill="#0A0A0A"/>
+            <polygon points="622,318 638,318 644,335 616,335" fill="#0A0A0A"/>
+
+            <!-- ==================== UNTERIRDISCHER KRYO-TRESOR & RODRIGUEZ-BOHRSCHACHT ==================== -->
+            <!-- Schweres schwarzes Beton/Regolith-Sockelfundament -->
+            <rect x="234" y="336" width="732" height="10" fill="#0A0A0A"/>
+
+            <!-- Symmetrische unterirdische Kryo-Pufferkammern (aus Vorschlag H) -->
+            <rect x="406" y="346" width="150" height="72" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="4.5"/>
+            <rect x="644" y="346" width="150" height="72" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="4.5"/>
+            <!-- Zylindrische Pufferbehälter links -->
+            <rect x="424" y="358" width="30" height="48" rx="8" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="1.7"/>
+            <rect x="466" y="358" width="30" height="48" rx="8" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="1.7"/>
+            <rect x="508" y="358" width="30" height="48" rx="8" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="1.7"/>
+            <!-- Zylindrische Pufferbehälter rechts -->
+            <rect x="662" y="358" width="30" height="48" rx="8" fill="#E60000" stroke="#0A0A0A" stroke-width="1.7"/>
+            <rect x="704" y="358" width="30" height="48" rx="8" fill="#E60000" stroke="#0A0A0A" stroke-width="1.7"/>
+            <rect x="746" y="358" width="30" height="48" rx="8" fill="#E60000" stroke="#0A0A0A" stroke-width="1.7"/>
+
+            <!-- Zentraler vertikaler Rodriguez-Schmelzbohrschacht in die Gletschereisschicht (aus Vorschlag E) -->
+            <path d="M526 426 C532 464 560 494 600 502 C640 494 668 464 674 426 Z" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="2.1"/>
+            <!-- Schmelzwasser-Spiegel in der Kaverne -->
+            <path d="M558 474 Q600 478 642 474 C632 490 618 498 600 502 C582 498 568 490 558 474 Z" fill="#F2B705" />
+            <!-- Bohrschaft -->
+            <rect x="593" y="346" width="14" height="134" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="2.7"/>
+            <!-- 18 kW Thermischer Kupfer-Schmelzkopf -->
+            <polygon points="593,480 607,480 600,498" fill="#E60000" stroke="#0A0A0A" stroke-width="1.8"/>
+
+            <!-- Maßlinien & technische Hinweise -->
+            <line x1="686" y1="472" x2="788" y2="472" stroke="#F4EFE2" stroke-width="1.6"/>
+            <text font-weight="700" x="796" y="476" font-family="Barlow Condensed" font-size="14.2" fill="#F4EFE2">RODRIGUEZ-SCHMELZKAVERNE · 65 L/h H₂O</text>
+
+            <line x1="678" y1="64" x2="778" y2="64" stroke="#0A0A0A" stroke-width="1.6"/>
+            <text font-weight="700" x="786" y="68" font-family="Barlow Condensed" font-size="14.2" fill="#0A0A0A">Ø 9,0 M SCHWERLAST-RÜCKKEHRSTUFE (1.200 t METHALOX)</text>
+          </svg>
+      </div></div>
+
+      <!-- TECHNOLOGIE-MODULE -->
+      <div class="module">
+        <article class="modul ">
+          <header><span>01 // BODEN-EXTRAKTION (EIS &amp; REGOLITH)</span><svg class="cross" viewBox="0 0 32 32" role="img" aria-label="Schweizerkreuz"><path fill="#E60000" d="M0 0h32v32H0z"/><path fill="#F4EFE2" d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z"/></svg></header>
+          <svg class="art " viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path fill="#F4EFE2" d="M-200-200h1400v1200h-1400z"/><path fill="#F2B705" d="M520 470L1520 499L1505 641ZM520 470L1471 779L1417 911ZM520 470L1345 1034L1257 1146ZM520 470L1153 1244L1036 1326ZM520 470L909 1391L774 1437ZM520 470L634 1463L491 1470ZM520 470L349 1455L211 1421ZM520 470L79 1367L-44 1295ZM520 470L-156 1207L-254 1103ZM520 470L-336 986L-401 859ZM520 470L-447 724L-473 584ZM520 470L-480 441L-465 299ZM520 470L-431 161L-377 29ZM520 470L-305 -94L-217 -206ZM520 470L-113 -304L4 -386ZM520 470L131 -451L266 -497ZM520 470L406 -523L549 -530ZM520 470L691 -515L829 -481ZM520 470L961 -427L1084 -355ZM520 470L1196 -267L1294 -163ZM520 470L1376 -46L1441 81ZM520 470L1487 216L1513 356Z"/><g transform="translate(400 -10) scale(0.78)"><path fill="none" stroke="#0A0A0A" stroke-width="9" d="M-28 60L42 127M28 60L-42 127M-42 127L42 127M-42 127L55 193M42 127L-55 193M-55 193L55 193M-55 193L69 260M55 193L-69 260M-69 260L69 260M-69 260L83 327M69 260L-83 327M-83 327L83 327M-83 327L96 393M83 327L-96 393M-96 393L96 393M-96 393L110 460M96 393L-110 460M-110 460L110 460"/><path fill="none" stroke="#0A0A0A" stroke-width="17" d="M-28 56L-110 462M28 56L110 462"/><path fill="#0A0A0A" d="M-46 40h92v22h-92zM-22 8h44v34h-44zM-6-40h12v50h-12zM-92 214h184v22h-184z"/></g><path fill="#E60000" d="M0 350h800v170H0z"/><path fill="#0A0A0A" d="M0 430L250 412L520 440L800 418V520H0Z"/><path fill="#0A0A0A" d="M60 372l90 8l-60 8zM620 380l110-8l-70 18zM210 392l60-6l-30 14z"/><path fill="#F4EFE2" d="M366 342h68v112l-34 56l-34-56z"/><path fill="#0A0A0A" d="M376 330h48v122l-24 42l-24-42z"/><path fill="#E60000" d="M376 452h48l-24 42z"/><path fill="#F2B705" d="M376 366l48 14v10l-48-14zM376 400l48 14v10l-48-14z"/><path fill="#0A0A0A" d="M90 350v-60h70v-60h26v60h54v60zM580 350v-90h24v50h40v-80h24v80h60v40z"/></svg>
+          <div class="copy"><h3 class="ttl">Extraktion</h3><p>Thermischer Rodriguez-Bohrer schmilzt subglaziales Gletschereis (65&nbsp;L/h); Zeolith-13X-Betten verdichten 7&nbsp;mbar Mars-CO₂ verschleißfrei auf 30&nbsp;bar.</p><button type="button" class="btn sec" onclick="showPage('page-blueprint'); selectModule(0);">Modul 01 &amp; 02 ansehen</button></div>
+        </article>
+        <article class="modul ">
+          <header><span>02 // ATMOSPHÄREN-SYNTHESE (SABATIER-PROZESS)</span><svg class="cross" viewBox="0 0 32 32" role="img" aria-label="Schweizerkreuz"><path fill="#E60000" d="M0 0h32v32H0z"/><path fill="#F4EFE2" d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z"/></svg></header>
+          <svg class="art " viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path fill="#F4EFE2" d="M-200-200h1400v1200h-1400z"/><path fill="#E60000" d="M400 260L1400 291L1385 432ZM400 260L1341 599L1284 728ZM400 260L1190 873L1096 978ZM400 260L962 1087L840 1158ZM400 260L679 1220L541 1250ZM400 260L369 1260L228 1245ZM400 260L61 1201L-68 1144ZM400 260L-213 1050L-318 956ZM400 260L-427 822L-498 700ZM400 260L-560 539L-590 401ZM400 260L-600 229L-585 88ZM400 260L-541 -79L-484 -208ZM400 260L-390 -353L-296 -458ZM400 260L-162 -567L-40 -638ZM400 260L121 -700L259 -730ZM400 260L431 -740L572 -725ZM400 260L739 -681L868 -624ZM400 260L1013 -530L1118 -436ZM400 260L1227 -302L1298 -180ZM400 260L1360 -19L1390 119Z"/><path fill-rule="evenodd" fill="#0A0A0A" d="M636.0 256.1L630.0 312.9L582.1 309.7L574.5 332.1L614.3 358.9L584.3 407.4L542.6 383.8L525.9 400.7L550.2 442.1L502.1 472.8L474.7 433.4L452.4 441.4L456.3 489.2L399.6 496.0L392.1 448.6L368.5 446.2L351.3 490.9L297.3 472.5L311.0 426.5L290.9 414.1L255.9 446.9L215.3 406.9L247.6 371.4L234.8 351.4L189.1 365.9L169.8 312.2L214.3 294.3L211.5 270.7L164.0 263.9L170.0 207.1L217.9 210.3L225.5 187.9L185.7 161.1L215.7 112.6L257.4 136.2L274.1 119.3L249.8 77.9L297.9 47.2L325.3 86.6L347.6 78.6L343.7 30.8L400.4 24.0L407.9 71.4L431.5 73.8L448.7 29.1L502.7 47.5L489.0 93.5L509.1 105.9L544.1 73.1L584.7 113.1L552.4 148.6L565.2 168.6L610.9 154.1L630.2 207.8L585.7 225.7L588.5 249.3ZM225.4 260a174.6 174.6 0 1 0 349.3 0a174.6 174.6 0 1 0 -349.3 0Z"/><circle cx="400" cy="260" r="160" fill="#F4EFE2"/><g transform="translate(400 290) scale(0.82)"><path fill="#0A0A0A" d="M0-250C30-170 130-110 130 20C130 110 70 160 0 160C-70 160-130 110-130 20C-130-40-96-80-70-130C-60-90-46-80-30-76C-40-140-30-200 0-250Z"/><path fill="#E60000" d="M2-210C26-140 108-90 108 20C108 94 58 138 0 138C-58 138-108 94-108 20C-108-20-90-54-70-84C-52-54-30-48-8-46C-20-110-16-160 2-210Z"/><path fill="#F4EFE2" d="M4-60C20-20 60 10 60 60C60 104 32 126 0 126C-32 126-60 104-60 60C-60 30-40 10-26-10C-16 6-6 8 4 8C-2-20-2-40 4-60Z"/></g></svg>
+          <div class="copy"><h3 class="ttl">Konvertierung</h3><p>35-bar-PEM-Elektrolyseur spaltet Mars-Wasser; der autotherme Ruthenium-Sabatier-Kern (400&nbsp;°C) erzeugt Methan und führt 100&nbsp;% Kondensat zurück.</p><button type="button" class="btn sec" onclick="showPage('page-process');">Reaktionschemie öffnen</button></div>
+        </article>
+        <article class="modul wide">
+          <header><span>03 // KRYOGENIK (O₂ &amp; CH₄)</span><svg class="cross" viewBox="0 0 32 32" role="img" aria-label="Schweizerkreuz"><path fill="#E60000" d="M0 0h32v32H0z"/><path fill="#F4EFE2" d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z"/></svg></header>
+          <svg class="art " viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><path fill="#F4EFE2" d="M-200-200h1400v1200h-1400z"/><path fill="#F2B705" d="M420 300L1419 352L1403 482ZM420 300L1371 609L1323 731ZM420 300L1259 845L1180 949ZM420 300L1089 1043L986 1124ZM420 300L874 1191L754 1243ZM420 300L628 1278L498 1297ZM420 300L368 1299L238 1283ZM420 300L111 1251L-11 1203ZM420 300L-125 1139L-229 1060ZM420 300L-323 969L-404 866ZM420 300L-471 754L-523 634ZM420 300L-558 508L-577 378ZM420 300L-579 248L-563 118ZM420 300L-531 -9L-483 -131ZM420 300L-419 -245L-340 -349ZM420 300L-249 -443L-146 -524ZM420 300L-34 -591L86 -643ZM420 300L212 -678L342 -697ZM420 300L472 -699L602 -683ZM420 300L729 -651L851 -603ZM420 300L965 -539L1069 -460ZM420 300L1163 -369L1244 -266ZM420 300L1311 -154L1363 -34ZM420 300L1398 92L1417 222Z"/><circle cx="420" cy="250" r="210" fill="#E60000"/><path fill="#0A0A0A" stroke="#F4EFE2" stroke-width="8" d="M80 540V210a110 110 0 0 1 220 0V540Z"/><path fill="#F2B705" d="M102 540V214a88 88 0 0 1 50-80V540Z"/><path fill="#F2B705" d="M84 300h212v84h-212z"/><text x="190" y="364" text-anchor="middle" font-family="Anton" font-size="62" fill="#0A0A0A">O<tspan font-size="40" dy="12">2</tspan></text><path fill="#0A0A0A" stroke="#F4EFE2" stroke-width="8" d="M320 540V210a110 110 0 0 1 220 0V540Z"/><path fill="#E60000" d="M342 540V214a88 88 0 0 1 50-80V540Z"/><path fill="#E60000" d="M324 300h212v84h-212z"/><text x="430" y="364" text-anchor="middle" font-family="Anton" font-size="62" fill="#F4EFE2">CH<tspan font-size="40" dy="12">4</tspan></text><path fill="#0A0A0A" d="M0 470h800v50H0z"/><g transform="translate(665 235) rotate(24) scale(2.5)"><path fill="#F4EFE2" stroke="#F4EFE2" stroke-width="22" stroke-linejoin="miter" d="M0-60C16-34 20-10 16 22L32 44L30 62L12 48L-12 48L-30 62L-32 44L-16 22C-20-10-16-34 0-60Z"/><path fill="#0A0A0A" d="M0-60C16-34 20-10 16 22L32 44L30 62L12 48L-12 48L-30 62L-32 44L-16 22C-20-10-16-34 0-60Z"/><path fill="#E60000" d="M-2-46C-14-26-15-4-11 24L-11 42L-2 42ZM-18 28L-26 45L-26 52L-15 44Z"/><circle cx="2" cy="-14" r="7" fill="#F4EFE2"/></g><path fill="#0A0A0A" d="M300 420h20v16h-20zM540 420h80v16h-80z"/></svg>
+          <div class="copy"><h3 class="ttl">Kryotanking</h3><p>Zweistufige Helium-Pulsrohrkühler verflüssigen LOX bei 90,2&nbsp;K und LCH₄ bei 111,6&nbsp;K ohne Verdampfungsverlust direkt in die Raketentanks.</p><button type="button" class="btn sec" onclick="showPage('page-blueprint'); selectModule(4);">Kryo-Stufe &amp; Datenblatt</button></div>
+        </article>
+      </div>
+
+      <!-- MASSENHEBEL -->
+      <div class="lever">
+        <div class="lever-head">
+          <p class="kick">Ziolkowski-Gleichung vs. In-situ-Synthese</p>
+          <h2 class="ttl xl">Warum Treibstoff vor Ort erzeugt werden muss</h2>
+          <button type="button" onclick="showPage('page-businessplan')" class="btn">Kapitalplan &amp; Ökonomie</button>
+        </div>
+        <div class="black lever-a">
+          <p>Konventioneller Erd-Import für 1.200 t Rückflug-Treibstoff</p>
+          <strong>~21.600 t</strong>
+          <p>Startmasse im Erdorbit</p>
+          <p class="small">&gt; 15 Orbit-Betankungsflüge pro Rückkehrmission · Ziolkowski-Faktor ~18 : 1</p>
+        </div>
+        <div class="red lever-b">
+          <p>Vor-Ort-Synthese mit 3× ARES-1 Anlagen auf dem Mars</p>
+          <strong>14,5 t</strong>
+          <p>Hardware ab Erde → 1.200 t Methalox</p>
+          <p class="small">erzeugt 1.200 t flüssiges LOX / LCH₄ vor Ort (&gt; 80× Hebel)</p>
+        </div>
+      </div>
+
+      <!-- VISION & MISSION -->
+      <div class="duo">
+        <div><div class="pic"><img class="" src="assets/art/blick.svg" width="2445" height="2223" alt=""></div><div class="copy"><h2 class="mega">Vision</h2><h3>Multiplanetare Unabhängigkeit</h3><p>Autarke Energieinfrastruktur im gesamten Sonnensystem.</p></div></div>
+        <div><div class="pic"><img class="" src="assets/art/tanks.svg" width="2220" height="2592" alt=""></div><div class="copy"><h2 class="mega">Mission</h2><h3>Serienreife Vor-Ort-Synthese</h3><p>Schlüsselfertige autonome Treibstofffabriken ab Werk.</p></div></div>
+      </div>
+
+      <!-- PLAKATE -->
+      <div class="strip"><h2 class="ttl xl">Propaganda der Zukunft</h2></div>
+      <div class="gallery">
+        <a href="assets/art/plakat-01.webp" target="_blank" rel="noopener"><img src="assets/art/plakat-01.webp" width="848" height="1264" loading="lazy" alt="Plakat 01: VORWÄRTS ZUM MARS!"><span>PLAKAT 01 // VORWÄRTS ZUM MARS!</span></a><a href="assets/art/plakat-02.webp" target="_blank" rel="noopener"><img src="assets/art/plakat-02.webp" width="848" height="1264" loading="lazy" alt="Plakat 02: KRAFT AUS ROTEM STAUB"><span>PLAKAT 02 // KRAFT AUS ROTEM STAUB</span></a><a href="assets/art/plakat-05.webp" target="_blank" rel="noopener"><img src="assets/art/plakat-05.webp" width="848" height="1264" loading="lazy" alt="Plakat 05: CH4 + O2 = ZUKUNFT"><span>PLAKAT 05 // CH4 + O2 = ZUKUNFT</span></a><a href="assets/art/plakat-06.webp" target="_blank" rel="noopener"><img src="assets/art/plakat-06.webp" width="848" height="1264" loading="lazy" alt="Plakat 06: NUR VORWÄRTS!"><span>PLAKAT 06 // NUR VORWÄRTS!</span></a><a href="assets/art/plakat-08.webp" target="_blank" rel="noopener"><img src="assets/art/plakat-08.webp" width="848" height="1264" loading="lazy" alt="Plakat 08: DER ROTE PLANET LIEFERT"><span>PLAKAT 08 // DER ROTE PLANET LIEFERT</span></a>
+      </div>
+
+    </section>
+
+    <section id="page-blueprint" class="page-content hidden">
+      <div class="page-head">
+        <div class="pic"><img class="" src="assets/art/zahnrad.svg" width="2205" height="2502" alt=""></div>
+        <div class="copy">
+          <p class="kick">KONSTRUKTION &amp; SYSTEMARCHITEKTUR</p>
+          <h1><span class="slogan">Kraft aus rotem Staub.</span><span class="plate">ARES-1 BAUPLAN &amp; BAUGRUPPEN</span></h1>
+          <a href="#specs-anchor" onclick="document.getElementById('specs-anchor').scrollIntoView({behavior:'smooth'}); return false;" class="btn">Zum technischen Datenblatt ↓</a>
+        </div>
+      </div>
+
+      <!-- KLICKBARE GESAMTANORDNUNG -->
+      <div class="tech">
+        <div class="bar"><span>GESAMTANORDNUNG // Ø 9,0 M NUTZLAST-CHASSIS (REV 3.8)</span><span>Baugruppe anklicken für Detailschnitt ↓</span></div>
+        <div class="scroll">
+          <svg viewBox="0 0 920 270" class="w-full min-w-[680px] h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M40 245 C75 135 195 28 460 28 C725 28 845 135 880 245" stroke="#0A0A0A" stroke-width="2.1" stroke-dasharray="6 4"/>
+            <text font-weight="700" x="460" y="20" text-anchor="middle" font-family="Barlow Condensed" font-size="12.5" fill="#0A0A0A">NUTZLASTHÜLLKURVE SCHWERLASTTRÄGER (Ø 9,0 M)</text>
+
+            <rect x="130" y="220" width="660" height="20" fill="#0A0A0A"/>
+            <text font-weight="700" x="460" y="233" text-anchor="middle" font-family="Barlow Condensed" font-size="11.9" fill="#F4EFE2">ISO-FLUGCHASSIS MIT SCHOCK- &amp; VIBRATIONSDÄMPFUNG (4.850 KG TROCKENMASSE)</text>
+
+            <g class="cad-hotspot" onclick="selectModule(0)">
+              <rect x="145" y="102" width="114" height="118" fill="#E60000" stroke="#0A0A0A" stroke-width="3.0"/>
+              <line x1="202" y1="220" x2="202" y2="262" stroke="#E60000" stroke-width="4.5"/>
+              <polygon points="196,258 208,258 202,268" fill="#E60000"/>
+              <text font-weight="700" x="202" y="132" text-anchor="middle" font-family="Barlow Condensed" font-size="12.5" fill="#F4EFE2">MODUL 01</text>
+              <text font-weight="700" x="202" y="156" text-anchor="middle" font-family="Barlow Condensed" font-size="15.0" fill="#F4EFE2">Schmelzbohrer</text>
+              <text font-weight="700" x="202" y="176" text-anchor="middle" font-family="Barlow Condensed" font-size="12.5" fill="#F4EFE2">18 kW · 65 L/h</text>
+            </g>
+
+            <g class="cad-hotspot" onclick="selectModule(1)">
+              <rect x="274" y="102" width="114" height="118" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="2.7"/>
+              <text font-weight="700" x="331" y="132" text-anchor="middle" font-family="Barlow Condensed" font-size="12.5" fill="#0A0A0A">MODUL 02</text>
+              <text font-weight="700" x="331" y="156" text-anchor="middle" font-family="Barlow Condensed" font-size="15.0" fill="#0A0A0A">CO₂-Sorption</text>
+              <text font-weight="700" x="331" y="176" text-anchor="middle" font-family="Barlow Condensed" font-size="12.5" fill="#0A0A0A">Zeolith · 30 bar</text>
+            </g>
+
+            <g class="cad-hotspot" onclick="selectModule(2)">
+              <rect x="403" y="102" width="114" height="118" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="2.7"/>
+              <text font-weight="700" x="460" y="132" text-anchor="middle" font-family="Barlow Condensed" font-size="12.5" fill="#F4EFE2">MODUL 03</text>
+              <text font-weight="700" x="460" y="156" text-anchor="middle" font-family="Barlow Condensed" font-size="15.0" fill="#F4EFE2">PEM-Stack</text>
+              <text font-weight="700" x="460" y="176" text-anchor="middle" font-family="Barlow Condensed" font-size="12.5" fill="#F4EFE2">36 Zellen · 35 bar</text>
+            </g>
+
+            <g class="cad-hotspot" onclick="selectModule(3)">
+              <rect x="532" y="92" width="114" height="128" fill="#E60000" stroke="#0A0A0A" stroke-width="2.7"/>
+              <text font-weight="700" x="589" y="126" text-anchor="middle" font-family="Barlow Condensed" font-size="12.5" fill="#F4EFE2">MODUL 04</text>
+              <text font-weight="700" x="589" y="150" text-anchor="middle" font-family="Barlow Condensed" font-size="15.0" fill="#F4EFE2">Sabatier-Kern</text>
+              <text font-weight="700" x="589" y="170" text-anchor="middle" font-family="Barlow Condensed" font-size="12.5" fill="#F4EFE2">400 °C Ru/Al₂O₃</text>
+            </g>
+
+            <g class="cad-hotspot" onclick="selectModule(4)">
+              <rect x="661" y="82" width="114" height="138" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="3.0"/>
+              <text font-weight="700" x="718" y="118" text-anchor="middle" font-family="Barlow Condensed" font-size="12.5" fill="#F4EFE2">MODUL 05</text>
+              <text font-weight="700" x="718" y="142" text-anchor="middle" font-family="Barlow Condensed" font-size="15.0" fill="#F4EFE2">Kryo-Stufe</text>
+              <text font-weight="700" x="718" y="162" text-anchor="middle" font-family="Barlow Condensed" font-size="12.5" fill="#F4EFE2">90,2 K / 111,6 K</text>
+              <text font-weight="700" x="718" y="198" text-anchor="middle" font-family="Barlow Condensed" font-size="11.2" fill="#F4EFE2">LOX &amp; LCH₄</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+
+      <!-- BAUGRUPPEN-INSPEKTOR -->
+      <div class="mods" role="group" aria-label="Baugruppen auswählen">
+        <button type="button" onclick="selectModule(0)" id="mod-btn-0" class="module-tab-btn is-selected"><span class="module-num">01</span><span class="module-name">Schmelzbohrer</span><span class="module-sub">Rodriguez-Sonde</span></button><button type="button" onclick="selectModule(1)" id="mod-btn-1" class="module-tab-btn"><span class="module-num">02</span><span class="module-name">CO₂-Sorption</span><span class="module-sub">TSA-Verdichter</span></button><button type="button" onclick="selectModule(2)" id="mod-btn-2" class="module-tab-btn"><span class="module-num">03</span><span class="module-name">PEM-Elektrolyse</span><span class="module-sub">35-bar-Zellstack</span></button><button type="button" onclick="selectModule(3)" id="mod-btn-3" class="module-tab-btn"><span class="module-num">04</span><span class="module-name">Sabatier-Reaktor</span><span class="module-sub">Ru-Festbettkern</span></button><button type="button" onclick="selectModule(4)" id="mod-btn-4" class="module-tab-btn"><span class="module-num">05</span><span class="module-name">Kryo-Verflüssiger</span><span class="module-sub">Pulsrohr-Stufen</span></button>
+      </div>
+      <div id="module-inspector-panel"><!-- Dynamisch befüllt über selectModule() --></div>
+
+      <!-- TECHNISCHES DATENBLATT -->
+      <div id="specs-anchor">
+        <div class="strip"><p class="kick">TECHNISCHES DATENBLATT</p><h2 class="ttl">Spezifikationen ARES-1</h2></div>
+        <div class="cols3 tabular-nums">
+          <div><h3>Mechanik &amp; Energie</h3><dl class="facts"><div><dt>Nutzlastprofil</dt><dd>Ø 9,0 m Rack</dd></div><div><dt>Trockenmasse</dt><dd>4.850 kg</dd></div><div><dt>Leistungsaufnahme</dt><dd>220–280 kWe</dd></div><div><dt>Auslegungsdauer</dt><dd>&gt; 10 Mars-Jahre</dd></div></dl></div>
+          <div><h3>Tagesproduktion (pro Sol)</h3><dl class="facts"><div><dt>Gesamtausstoß</dt><dd>1.250 kg / Sol</dd></div><div><dt>Flüssigsauerstoff (LOX)</dt><dd>975 kg @ 90,2 K</dd></div><div><dt>Flüssigmethan (LCH₄)</dt><dd>275 kg @ 111,6 K</dd></div><div><dt>Mischungsverhältnis O/F</dt><dd>3,55 : 1</dd></div></dl></div>
+          <div><h3>Prozessparameter</h3><dl class="facts"><div><dt>Bohrtiefe Regolith</dt><dd>bis 4,5 m</dd></div><div><dt>Wasserförderung</dt><dd>65 kg/h H₂O</dd></div><div><dt>CO₂-Reinheit / Druck</dt><dd>99,2 % @ 30 bar</dd></div><div><dt>Sabatier-Umsatz</dt><dd>&gt; 98,5 % @ 400 °C</dd></div></dl></div>
+        </div>
+      </div>
+
+      <!-- QUALIFIKATIONSPFAD -->
+      <div class="strip"><p class="kick">24+ Monate Entwicklungszyklus</p><h2 class="ttl">Qualifikationspfad bis Flugreife (TRL 4 → TRL 9)</h2></div>
+      <div class="phases">
+        <div class=""><span class="num">01</span><p class="kick">PHASE 01 · Monate 1–6</p><h3>Dauerlauf Katalyse &amp; PEM</h3><p>1.000-h-Validierung des Ru/Al₂O₃-Betts und Aufbau des 35-bar-PEM-Stacks.</p><strong>MEILENSTEIN: TRL 4</strong></div><div class=""><span class="num">02</span><p class="kick">PHASE 02 · Monate 7–14</p><h3>Mars-Simulationskammer</h3><p>Systemtest bei 6&nbsp;mbar CO₂, −80&nbsp;°C und künstlichem Permafrost-Regolith.</p><strong>MEILENSTEIN: TRL 6</strong></div><div class=""><span class="num">03</span><p class="kick">PHASE 03 · Monate 15–22</p><h3>Flug-Rack &amp; Schocktest</h3><p>Integration im 9-m-Trägerrahmen inklusive Vibrations- und Akustikqualifikation.</p><strong>MEILENSTEIN: TRL 7/8</strong></div><div class="red"><span class="num">04</span><p class="kick">PHASE 04 · ab Monat 24</p><h3>Serienfertigung</h3><p>Schlüsselfertige Auslieferung qualifizierter Flugmodule an Trägerbetreiber.</p><strong>MEILENSTEIN: TRL 9</strong></div>
+      </div>
+
+    </section>
+
+    <section id="page-process" class="page-content hidden">
+      <div class="page-head">
+        <div class="pic"><img class="" src="assets/art/tanks.svg" width="2220" height="2592" alt=""></div>
+        <div class="copy">
+          <p class="kick">PROZESSFÜHRUNG &amp; THERMODYNAMIK</p>
+          <h1><span class="slogan">CH4 + O2<br>= Zukunft.</span><span class="plate">PROZESS &amp; REAKTIONSCHEMIE</span></h1>
+          
+        </div>
+      </div>
+
+      <!-- FLIESSBILD -->
+      <div class="strip slim"><h2 class="ttl">P&amp;ID Schaltbild</h2><p class="kick">GESCHLOSSENER STOFF- &amp; WÄRMEKREISLAUF · 100 % H₂O-KONDENSATRÜCKFÜHRUNG</p></div>
+      <div class="tech"><div class="scroll">
+          <svg viewBox="0 0 1040 236" class="w-full min-w-[740px] h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="16" y="24" width="232" height="80" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="2.7"/>
+            <text font-weight="700" x="30" y="47" font-family="Barlow Condensed" font-size="11.6" fill="#0A0A0A">01A · SUBGLAZIALES EIS</text>
+            <text font-weight="700" x="30" y="69" font-family="Barlow Condensed" font-size="15.9" fill="#0A0A0A">Rodriguez-Schmelzsonde</text>
+            <text font-weight="700" x="30" y="89" font-family="Barlow Condensed" font-size="12.2" fill="#0A0A0A">65 L/h H₂O · 18 kW Heizkopf</text>
+
+            <rect x="16" y="128" width="232" height="80" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="2.7"/>
+            <text font-weight="700" x="30" y="151" font-family="Barlow Condensed" font-size="11.6" fill="#0A0A0A">01B · MARS-ATMOSPHÄRE</text>
+            <text font-weight="700" x="30" y="173" font-family="Barlow Condensed" font-size="15.9" fill="#0A0A0A">Zeolith-13X Sorption</text>
+            <text font-weight="700" x="30" y="193" font-family="Barlow Condensed" font-size="12.2" fill="#0A0A0A">7 mbar → 30 bar CO₂ (99,2 %)</text>
+
+            <path d="M248 64 L344 64" stroke="#0A0A0A" stroke-width="3.0"/>
+            <polygon points="340,60 348,64 340,68" fill="#0A0A0A"/>
+            <text font-weight="700" x="296" y="55" text-anchor="middle" font-family="Barlow Condensed" font-size="11.6" fill="#0A0A0A">H₂O (l)</text>
+
+            <path d="M248 168 L344 168" stroke="#0A0A0A" stroke-width="3.0"/>
+            <polygon points="340,164 348,168 340,172" fill="#0A0A0A"/>
+            <text font-weight="700" x="296" y="159" text-anchor="middle" font-family="Barlow Condensed" font-size="11.6" fill="#0A0A0A">CO₂ (30 bar)</text>
+
+            <rect x="350" y="24" width="268" height="80" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="2.7"/>
+            <text font-weight="700" x="366" y="47" font-family="Barlow Condensed" font-size="11.6" fill="#F4EFE2">02A · PEM-ELEKTROLYSE</text>
+            <text font-weight="700" x="366" y="69" font-family="Barlow Condensed" font-size="15.9" fill="#F4EFE2">2 H₂O → 2 H₂ + O₂</text>
+            <text font-weight="700" x="366" y="89" font-family="Barlow Condensed" font-size="12.2" fill="#F4EFE2">35 bar Direktdruck · Nafion-Stack</text>
+
+            <path d="M454 104 L454 128" stroke="#E60000" stroke-width="3.0"/>
+            <polygon points="450,123 454,130 458,123" fill="#E60000"/>
+            <text font-weight="700" x="440" y="120" text-anchor="end" font-family="Barlow Condensed" font-size="11.6" fill="#0A0A0A">4 H₂</text>
+
+            <path d="M502 128 L502 104" stroke="#0A0A0A" stroke-width="2.4" stroke-dasharray="3 3"/>
+            <polygon points="498,109 502,102 506,109" fill="#0A0A0A"/>
+            <text font-weight="700" x="514" y="120" text-anchor="start" font-family="Barlow Condensed" font-size="11.6" fill="#0A0A0A">2 H₂O Rücklauf</text>
+
+            <rect x="350" y="128" width="268" height="80" fill="#E60000" stroke="#0A0A0A" stroke-width="2.7"/>
+            <text font-weight="700" x="366" y="151" font-family="Barlow Condensed" font-size="11.6" fill="#F4EFE2">02B · SABATIER-KERN (400 °C)</text>
+            <text font-weight="700" x="366" y="173" font-family="Barlow Condensed" font-size="15.9" fill="#F4EFE2">CO₂ + 4 H₂ ⇌ CH₄ + 2 H₂O</text>
+            <text font-weight="700" x="366" y="193" font-family="Barlow Condensed" font-size="12.2" fill="#F4EFE2">Ru/Al₂O₃ · Abwärme heizt Sonde</text>
+
+            <path d="M618 64 L714 64" stroke="#0A0A0A" stroke-width="3.3"/>
+            <polygon points="710,60 718,64 710,68" fill="#0A0A0A"/>
+            <text font-weight="700" x="666" y="55" text-anchor="middle" font-family="Barlow Condensed" font-size="11.6" fill="#0A0A0A">O₂ Gas</text>
+
+            <path d="M618 168 L714 168" stroke="#0A0A0A" stroke-width="3.3"/>
+            <polygon points="710,164 718,168 710,172" fill="#0A0A0A"/>
+            <text font-weight="700" x="666" y="159" text-anchor="middle" font-family="Barlow Condensed" font-size="11.6" fill="#0A0A0A">CH₄ Gas</text>
+
+            <rect x="720" y="24" width="304" height="184" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="3.0"/>
+            <text font-weight="700" x="738" y="47" font-family="Barlow Condensed" font-size="11.6" fill="#0A0A0A">03 · ZERO-BOIL-OFF KRYOGENIK</text>
+            <text font-weight="700" x="738" y="69" font-family="Barlow Condensed" font-size="16.5" fill="#0A0A0A">Pulsrohr-Verflüssigung</text>
+
+            <rect x="738" y="84" width="268" height="48" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="1.8"/>
+            <text font-weight="700" x="750" y="104" font-family="Barlow Condensed" font-size="12.8" fill="#F4EFE2">LOX · 975 kg/Sol</text>
+            <text font-weight="700" x="994" y="104" text-anchor="end" font-family="Barlow Condensed" font-size="12.2" fill="#F4EFE2">90,2 K (−183 °C)</text>
+            <text font-weight="700" x="750" y="122" font-family="Barlow Condensed" font-size="13.4" fill="#F4EFE2">Sauerstoff-Haupttank (78 % Masse)</text>
+
+            <rect x="738" y="144" width="268" height="48" fill="#E60000" stroke="#0A0A0A" stroke-width="1.8"/>
+            <text font-weight="700" x="750" y="164" font-family="Barlow Condensed" font-size="12.8" fill="#F4EFE2">LCH₄ · 275 kg/Sol</text>
+            <text font-weight="700" x="994" y="164" text-anchor="end" font-family="Barlow Condensed" font-size="12.2" fill="#F4EFE2">111,6 K (−162 °C)</text>
+            <text font-weight="700" x="750" y="182" font-family="Barlow Condensed" font-size="13.4" fill="#F4EFE2">Methan-Haupttank (22 % Masse)</text>
+          </svg>
+      </div></div>
+
+      <!-- STÖCHIOMETRIE-VERGLEICH -->
+      <div id="chemistry-anchor" class="tabular-nums">
+        <div class="strip"><p class="kick">TRIEBWERKS-STÖCHIOMETRIE</p><h2 class="ttl">Asymmetrische Zusatz-Elektrolyse für 3,55 : 1</h2>
+          <p class="lead">Reine Sabatier-Kopplung liefert Sauerstoff und Methan nur im Verhältnis 2,0&nbsp;:&nbsp;1. Moderne Methalox-Triebwerke benötigen jedoch <strong>3,55&nbsp;:&nbsp;1</strong>. ARES-1 gleicht dieses Sauerstoffdefizit durch zusätzliche Mars-Eis-Elektrolyse aus.</p></div>
+        <div class="ratio-cap black"><span>STANDARD-SABATIER (O/F = 2,00 : 1)</span><span>Sauerstoff-Defizit</span></div>
+        <div class="ratio"><div style="width:66.7%"><b>66,7 %</b> LOX</div><div class="red" style="width:33.3%"><b>33,3 %</b> LCH₄</div></div>
+        <div class="ratio-cap black"><span>ARES-1 FLUGMISCHUNG (O/F = 3,55 : 1)</span><span>975 kg LOX : 275 kg LCH₄ / Sol</span></div>
+        <div class="ratio big"><div class="black" style="width:78%"><b>78,0 %</b> LOX (975 kg/Sol)</div><div class="red" style="width:22%"><b>22,0 %</b> LCH₄</div></div>
+      </div>
+
+      <!-- BEIDE HAUPTREAKTIONEN -->
+      <div class="duo react tabular-nums">
+        <div><p class="kick">REAKTION I · PEM-ELEKTROLYSE · ENDOTHERM</p><div class="formula">2 H₂O (l) &rarr; 2 H₂ (g) + O₂ (g)</div><dl class="facts"><div><dt>Standardenthalpie &Delta;H&deg;</dt><dd>+285,8 kJ/mol H₂O</dd></div><div><dt>Membran / Katalysator</dt><dd>Nafion-117 · Pt-Ir</dd></div><div><dt>Ausgangsdruck O₂</dt><dd>35 bar Direktdruck</dd></div></dl></div>
+        <div><p class="kick">REAKTION II · SABATIER-SYNTHESE · EXOTHERM</p><div class="formula">CO₂ (g) + 4 H₂ (g) &#8652; CH₄ (g) + 2 H₂O (g)</div><dl class="facts"><div><dt>Reaktionsenthalpie &Delta;H&deg;₂₉₈</dt><dd>&minus;165,0 kJ/mol</dd></div><div><dt>Katalysatorbett</dt><dd>0,5 % Ru auf &gamma;-Al₂O₃</dd></div><div><dt>Kondensat-Kreislauf</dt><dd>100 % zurück in Reaktion I</dd></div></dl></div>
+      </div>
+
+    </section>
+
+    <section id="page-businessplan" class="page-content hidden">
+      <div class="page-head">
+        <div class="pic"><img class="" src="assets/art/pfeil.svg" width="2223" height="2601" alt=""></div>
+        <div class="copy">
+          <p class="kick">INVESTOREN-MEMORANDUM · METHALOX SYSTEMS AG</p>
+          <h1><span class="slogan">Nur vorwärts!</span><span class="plate">GESCHÄFTSMODELL &amp; KAPITALPLAN</span></h1>
+          <p class="lead tabular-nums">Break-Even: Jahr 5 · Ziel-EBIT Jahr 7: 32 %</p>
+        </div>
+      </div>
+
+      <!-- DREI FINANZBLÖCKE -->
+      <div class="cols3 money tabular-nums">
+        <div><p class="kick">Kapitalbedarf bis Erstlandung</p><strong>120 MIO. EUR</strong><p>Ergänzt durch nicht-verwässernde ESA-/Innovationszuschüsse.</p>
+          <div class="stack"><i class="yellow" style="width:10%">8</i><i class="red" style="width:27%">32 Mio.</i><i class="black" style="width:63%">80 Mio.</i></div>
+          <p class="legend"><span>Seed: 8M</span><span>Serie A: 32M</span><span>Serie B: 80M</span></p></div>
+        <div><p class="kick">Unit Economics pro ARES-1</p><strong>&lt; 18 MIO. EUR</strong><p>Serien-Herstellkosten ab Einheit #10 (Prototyp: 40 Mio. €).</p>
+          <div class="meter"><p><span>Herstellkosten Serie</span><b>&lt; 18 Mio. €</b></p><i style="width:10%"></i></div><div class="meter"><p><span>Direktverkauf Anlage</span><b>85 Mio. €</b></p><i style="width:47%"></i></div><div class="meter"><p><span>Treibstoffwert / Zyklus</span><b>&gt; 180 Mio. €</b></p><i style="width:100%"></i></div></div>
+        <div class="red"><p class="kick">Offtake-Tarif Marsoberfläche</p><strong>450 EUR / KG</strong><p>&gt; 80 % Ersparnis vs. Erd-Import · &gt; 65 % Bruttomarge.</p>
+          <div class="meter"><p><span>Import ab Erde</span><b>&gt; 3.000 €/kg</b></p><i style="width:100%"></i></div><div class="meter"><p><span>ARES-1 Oberflächentarif</span><b>450 €/kg</b></p><i style="width:15%"></i></div></div>
+      </div>
+
+      <!-- KAPITEL-REGISTER -->
+      <div class="strip"><h2 class="ttl">Strategisches Memorandum (Kapitel 1–8)</h2>
+        <button type="button" id="toggle-all-chapters-btn" onclick="toggleAllChapters()" class="btn">Alle 8 Kapitel untereinander öffnen</button></div>
+      <div class="reader">
+        <div id="bp-chapter-nav"></div>
+        <div id="bp-chapter-content"></div>
+      </div>
+
+    </section>
+
+    <section id="page-roadmap" class="page-content hidden">
+      <div id="roadmap-login-gate" class="gate">
+        <div class="pic"><img class="" src="assets/art/blick.svg" width="2445" height="2223" alt=""></div>
+        <div class="copy">
+          <p class="kick">Geschützter Bereich</p>
+          <h2 class="slogan">Nur für Gründer</h2>
+          <div class="gate-box">
+            <p>Dieser Bereich ist verschlüsselt.</p>
+            <form onsubmit="event.preventDefault(); if (window.FOUNDER_ROADMAP_APP) { window.FOUNDER_ROADMAP_APP.handleLoginSubmit(event); } return false;">
+              <label for="founder-password-input">Passwort</label>
+              <input id="founder-password-input" type="password" autocomplete="current-password" required />
+              <div id="founder-login-error" class="hidden"></div>
+              <label class="remember"><input id="founder-remember" type="checkbox" /> Auf diesem Gerät angemeldet bleiben</label>
+              <button type="submit" id="founder-unlock-submit" class="btn">Entsperren</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div id="roadmap-protected-mount" class="hidden"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="slogan">Boden &amp; Himmel. Autarkie im All.</p>
+    <div class="foot"><svg class="crest" viewBox="0 0 100 100" aria-hidden="true"><path fill-rule="evenodd" fill="#F4EFE2" d="M90.6 47.7L90.6 60.3L81.4 60.7L80.0 65.8L87.8 70.8L81.4 81.8L73.3 77.5L69.5 81.3L73.8 89.4L62.8 95.8L57.8 88.0L52.7 89.4L52.3 98.6L39.7 98.6L39.3 89.4L34.2 88.0L29.2 95.8L18.2 89.4L22.5 81.3L18.7 77.5L10.6 81.8L4.2 70.8L12.0 65.8L10.6 60.7L1.4 60.3L1.4 47.7L10.6 47.3L12.0 42.2L4.2 37.2L10.6 26.2L18.7 30.5L22.5 26.7L18.2 18.6L29.2 12.2L34.2 20.0L39.3 18.6L39.7 9.4L52.3 9.4L52.7 18.6L57.8 20.0L62.8 12.2L73.8 18.6L69.5 26.7L73.3 30.5L81.4 26.2L87.8 37.2L80.0 42.2L81.4 47.3ZM19.0 54a27.0 27.0 0 1 0 54.0 0a27.0 27.0 0 1 0 -54.0 0Z"/><g transform="translate(54 46) rotate(38) scale(0.66)"><path fill="#0A0A0A" stroke="#0A0A0A" stroke-width="22" stroke-linejoin="miter" d="M0-60C16-34 20-10 16 22L32 44L30 62L12 48L-12 48L-30 62L-32 44L-16 22C-20-10-16-34 0-60Z"/><path fill="#F4EFE2" d="M0-60C16-34 20-10 16 22L32 44L30 62L12 48L-12 48L-30 62L-32 44L-16 22C-20-10-16-34 0-60Z"/><path fill="#E60000" d="M-2-46C-14-26-15-4-11 24L-11 42L-2 42ZM-18 28L-26 45L-26 52L-15 44Z"/><circle cx="2" cy="-14" r="7" fill="#0A0A0A"/></g></svg><strong>METHALOX SYSTEMS AG</strong><svg class="cross" viewBox="0 0 32 32" role="img" aria-label="Schweizerkreuz"><path fill="#E60000" d="M0 0h32v32H0z"/><path fill="#F4EFE2" d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z"/></svg><span>SCHWEIZ</span><p>Autonome ISRU-Syntheseanlagen für interplanetare Raumfahrtmissionen</p></div>
+  </footer>
+
+  <!-- FOUNDER-LOGIN UND VERSCHLÜSSELTER INHALT -->
+  <script src="data/tresor.js?v=1"></script>
+  <script src="config/founderAuth.js?v=3"></script>
+
+  <!-- INTERAKTIVE BAUPLAN-, MEMORANDUM- & SEITEN-STEUERUNG -->
+  <script>
+    const ACTIVE_PAGE_STORAGE_KEY = 'methalox_active_page_v1';
+
+    const ARES_MODULES = [
+      {
+        code: 'BAUGRUPPE 01',
+        title: 'Thermische Rodriguez-Eisbohrsonde',
+        subtitle: 'Subglaziale Wassergewinnung & Perchlorat-Abscheidung',
+        summary: 'Wird über eine automatisierte Winde bis zu 4,5 m tief durch den Regolith abgesenkt, schmilzt eine geschlossene Wasserkaverne im Gletschereis und fördert kontinuierlich gereinigtes Speisewasser.',
+        specs: [
+          ['Thermische Leistung', '18 kW Incoloy-Heizkopf'],
+          ['Förderstrom', '65 L/h flüssiges H₂O'],
+          ['Aufbereitung', 'Zyklon + Ionentauscher (Perchlorat-frei)'],
+          ['Maximale Einsatztiefe', '4,5 m unter Landerniveau']
+        ],
+        svg: `
+          <svg viewBox="0 0 520 270" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="16" y="42" width="488" height="36" fill="#E60000"/>
+            <rect x="16" y="78" width="488" height="36" fill="#F2B705"/>
+            <rect x="16" y="114" width="488" height="140" fill="#0A0A0A"/>
+            <line x1="16" y1="42" x2="504" y2="42" stroke="#0A0A0A" stroke-width="2.7"/>
+            <line x1="16" y1="114" x2="504" y2="114" stroke="#0A0A0A" stroke-width="2.1"/>
+            <text font-weight="700" x="26" y="34" font-family="Barlow Condensed" font-size="12.3" fill="#0A0A0A">REGOLITH-DECKSCHICHT (0.0 M)</text>
+            <text font-weight="700" x="26" y="130" font-family="Barlow Condensed" font-size="12.3" fill="#F4EFE2">GLETSCHEREIS (&gt; 1,8 M)</text>
+            <path d="M188 184 C180 246 340 246 332 184 Z" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="2.2"/>
+            <rect x="232" y="12" width="56" height="176" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="3.0"/>
+            <rect x="242" y="64" width="36" height="44" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="1.8"/>
+            <text font-weight="700" x="260" y="90" text-anchor="middle" font-family="Barlow Condensed" font-size="11.1" fill="#0A0A0A">Ion-Ex</text>
+            <polygon points="232,188 288,188 260,234" fill="#E60000" stroke="#0A0A0A" stroke-width="2.2"/>
+            <text font-weight="700" x="260" y="210" text-anchor="middle" font-family="Barlow Condensed" font-size="11.7" fill="#F4EFE2">18 kW</text>
+            <text font-weight="700" x="348" y="218" font-family="Barlow Condensed" font-size="12.3" fill="#F4EFE2">Schmelzkaverne (65 L/h)</text>
+          </svg>`
+      },
+      {
+        code: 'BAUGRUPPE 02',
+        title: 'Thermischer CO₂-Sorptionsverdichter',
+        subtitle: 'Verschleißfreie Verdichtung von 7 mbar auf 30 bar',
+        summary: 'Ersetzt wartungsintensive Kolbenkompressoren durch ein wechselweise gekühltes und beheiztes Zeolith-13X-Doppelbett. Nutzt die kalte Marsnacht (−80 °C) zur passiven Adsorption.',
+        specs: [
+          ['Ansaugdruck', '6–8 mbar Marsatmosphäre (95,3 % CO₂)'],
+          ['Ausgangsdruck', '30 bar autogene Desorption (+150 °C)'],
+          ['Gasreinheit', '99,2 % CO₂'],
+          ['Staubschutz', 'Elektrostatischer Zyklonabscheider (99,99 %)']
+        ],
+        svg: `
+          <svg viewBox="0 0 520 270" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <line x1="24" y1="135" x2="96" y2="135" stroke="#E60000" stroke-width="3.3"/>
+            <text font-weight="700" x="24" y="122" font-family="Barlow Condensed" font-size="12.3" fill="#0A0A0A">7 mbar Rohgas</text>
+            <polygon points="96,95 138,135 96,175" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="2.7"/>
+            <text font-weight="700" x="112" y="138" text-anchor="middle" font-family="Barlow Condensed" font-size="11.1" fill="#0A0A0A">Zyklon</text>
+            <rect x="176" y="48" width="164" height="68" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="2.7"/>
+            <text font-weight="700" x="258" y="78" text-anchor="middle" font-family="Barlow Condensed" font-size="13.0" fill="#F4EFE2">BETT A · ADSORPTION</text>
+            <text font-weight="700" x="258" y="98" text-anchor="middle" font-family="Barlow Condensed" font-size="11.7" fill="#F4EFE2">Zeolith 13X @ −80 °C</text>
+            <rect x="176" y="152" width="164" height="68" fill="#E60000" stroke="#0A0A0A" stroke-width="2.7"/>
+            <text font-weight="700" x="258" y="182" text-anchor="middle" font-family="Barlow Condensed" font-size="13.0" fill="#F4EFE2">BETT B · DESORPTION</text>
+            <text font-weight="700" x="258" y="202" text-anchor="middle" font-family="Barlow Condensed" font-size="11.7" fill="#F4EFE2">Aufheizung +150 °C</text>
+            <path d="M340 82 L392 82 L392 135 L490 135" stroke="#0A0A0A" stroke-width="3.3"/>
+            <path d="M340 186 L392 186 L392 135" stroke="#0A0A0A" stroke-width="3.3"/>
+            <text font-weight="700" x="406" y="122" font-family="Barlow Condensed" font-size="13.7" fill="#0A0A0A">30 bar CO₂ →</text>
+          </svg>`
+      },
+      {
+        code: 'BAUGRUPPE 03',
+        title: 'PEM-Hochdruck-Elektrolyseur',
+        subtitle: 'Direktspaltung ohne flüssige Elektrolytlaugen',
+        summary: 'Spaltet deionisiertes Mars-Wasser an einer verstärkten Protonenaustauschmembran und liefert Sauerstoff direkt mit 35 bar Vordruck für die Kryoverflüssigung.',
+        specs: [
+          ['Zellarchitektur', '36-Zellen-Stack · Titan-Bipolarplatten'],
+          ['Membran / Katalysator', 'Nafion-117 · Platin-Iridium'],
+          ['Ausgangsdruck', '35 bar Differenzdruckbetrieb'],
+          ['Überwachung', 'H₂-in-O₂-Sensorik mit ms-Abschaltung']
+        ],
+        svg: `
+          <svg viewBox="0 0 520 270" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <line x1="28" y1="135" x2="124" y2="135" stroke="#0A0A0A" stroke-width="3.9"/>
+            <text font-weight="700" x="28" y="122" font-family="Barlow Condensed" font-size="12.3" fill="#0A0A0A">H₂O Speisewasser</text>
+            <rect x="124" y="48" width="36" height="174" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="2.7"/>
+            <text font-weight="700" x="142" y="138" text-anchor="middle" font-family="Barlow Condensed" font-size="12.3" fill="#0A0A0A" transform="rotate(-90 142 138)">ANODE (+)</text>
+            <rect x="166" y="48" width="22" height="174" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="2.7"/>
+            <text font-weight="700" x="177" y="138" text-anchor="middle" font-family="Barlow Condensed" font-size="11.1" fill="#F4EFE2" transform="rotate(-90 177 138)">NAFION-PEM</text>
+            <rect x="194" y="48" width="36" height="174" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="2.7"/>
+            <text font-weight="700" x="212" y="138" text-anchor="middle" font-family="Barlow Condensed" font-size="12.3" fill="#0A0A0A" transform="rotate(-90 212 138)">KATHODE (−)</text>
+            <rect x="240" y="48" width="76" height="174" fill="#F4EFE2" stroke="#0A0A0A" stroke-dasharray="4 3"/>
+            <text font-weight="700" x="278" y="138" text-anchor="middle" font-family="Barlow Condensed" font-size="13.0" fill="#0A0A0A">×36 Zellen</text>
+            <path d="M142 48 L142 26 L484 26" stroke="#0A0A0A" stroke-width="3.6"/>
+            <text font-weight="700" x="328" y="20" font-family="Barlow Condensed" font-size="13.0" fill="#0A0A0A">O₂ (35 bar) → Kryostufe</text>
+            <path d="M212 222 L212 246 L484 246" stroke="#E60000" stroke-width="3.6"/>
+            <text font-weight="700" x="328" y="238" font-family="Barlow Condensed" font-size="13.0" fill="#0A0A0A">H₂ → Sabatier-Reaktor</text>
+          </svg>`
+      },
+      {
+        code: 'BAUGRUPPE 04',
+        title: 'Autothermer Sabatier-Festbettreaktor',
+        subtitle: 'Kokungsfreie Methansynthese mit Wärmerückgewinnung',
+        summary: 'Wandelt CO₂ und H₂ über hochaktivem Ruthenium-Katalysator bei 400 °C zu Methan um. Das auskondensierte Reaktionswasser fließt zu 100 % zurück in die PEM-Elektrolyse.',
+        specs: [
+          ['Katalysator', '0,5 % Ruthenium auf γ-Al₂O₃-Pellets'],
+          ['Reaktionstemperatur', '400–420 °C (autotherm stabilisiert)'],
+          ['Umsatzgrad', '> 98,5 % Single-Pass mit Kondensator'],
+          ['Thermische Kopplung', 'Doppelmantel speist Eisschmelzkreislauf']
+        ],
+        svg: `
+          <svg viewBox="0 0 520 270" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <line x1="20" y1="92" x2="124" y2="92" stroke="#0A0A0A" stroke-width="3.3"/>
+            <text font-weight="700" x="22" y="78" font-family="Barlow Condensed" font-size="13.0" fill="#0A0A0A">CO₂ + 4 H₂</text>
+            <rect x="124" y="46" width="234" height="92" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="3.0"/>
+            <rect x="140" y="60" width="202" height="64" fill="#E60000" stroke="#E60000" stroke-width="2.1" stroke-dasharray="4 3"/>
+            <text font-weight="700" x="241" y="88" text-anchor="middle" font-family="Barlow Condensed" font-size="14.3" fill="#F4EFE2">Ru / Al₂O₃ FESTBETT</text>
+            <text font-weight="700" x="241" y="108" text-anchor="middle" font-family="Barlow Condensed" font-size="12.3" fill="#F4EFE2">400 °C · −165 kJ/mol</text>
+            <path d="M358 92 L416 92 L416 168" stroke="#0A0A0A" stroke-width="3.0"/>
+            <rect x="372" y="168" width="88" height="58" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="2.7"/>
+            <text font-weight="700" x="416" y="201" text-anchor="middle" font-family="Barlow Condensed" font-size="12.3" fill="#F4EFE2">Kondensator</text>
+            <line x1="460" y1="192" x2="504" y2="192" stroke="#0A0A0A" stroke-width="3.3"/>
+            <text font-weight="700" x="466" y="182" font-family="Barlow Condensed" font-size="12.3" fill="#0A0A0A">CH₄ →</text>
+            <path d="M372 212 L192 212 L192 146" stroke="#0A0A0A" stroke-width="2.7" stroke-dasharray="4 3"/>
+            <text font-weight="700" x="280" y="232" text-anchor="middle" font-family="Barlow Condensed" font-size="12.3" fill="#0A0A0A">← 100 % H₂O zurück zur Elektrolyse</text>
+          </svg>`
+      },
+      {
+        code: 'BAUGRUPPE 05',
+        title: 'Zweistufiger Pulsrohr-Kryoverflüssiger',
+        subtitle: 'Zero-Boil-Off-Verflüssigung & Raketenbetankung',
+        summary: 'Verflüssigt Sauerstoff und Methan ohne bewegliche Kaltkopfteile in einer vakuum-superisolierten Kammer und fördert beide Kryomedien verlustfrei in die Haupttanks.',
+        specs: [
+          ['LOX-Stufe', '90,2 K (−182,9 °C) · Dichte 1.141 kg/m³'],
+          ['LCH₄-Stufe', '111,6 K (−161,5 °C) · Dichte 422 kg/m³'],
+          ['Kältetechnik', 'Verschleißfreie Helium-Pulsrohrkühler'],
+          ['Transferleitung', 'MLI-vakuumisolierte Schnellkupplung']
+        ],
+        svg: `
+          <svg viewBox="0 0 520 270" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="38" y="34" width="444" height="178" fill="#F4EFE2" stroke="#0A0A0A" stroke-width="3.3"/>
+            <text font-weight="700" x="260" y="24" text-anchor="middle" font-family="Barlow Condensed" font-size="12.3" fill="#0A0A0A">MLI-VAKUUM-KRYOKAMMER (ZERO-BOIL-OFF)</text>
+            <rect x="74" y="64" width="166" height="118" fill="#0A0A0A" stroke="#0A0A0A" stroke-width="2.7"/>
+            <text font-weight="700" x="157" y="94" text-anchor="middle" font-family="Barlow Condensed" font-size="13.0" fill="#F4EFE2">LOX-KALTKOPF</text>
+            <text font-weight="700" x="157" y="128" text-anchor="middle" font-family="Anton" font-size="35.2" fill="#F4EFE2">90,2 K</text>
+            <text font-weight="700" x="157" y="156" text-anchor="middle" font-family="Barlow Condensed" font-size="12.3" fill="#F4EFE2">975 kg / Sol</text>
+            <rect x="280" y="64" width="166" height="118" fill="#E60000" stroke="#0A0A0A" stroke-width="2.7"/>
+            <text font-weight="700" x="363" y="94" text-anchor="middle" font-family="Barlow Condensed" font-size="13.0" fill="#F4EFE2">LCH₄-KALTKOPF</text>
+            <text font-weight="700" x="363" y="128" text-anchor="middle" font-family="Anton" font-size="35.2" fill="#F4EFE2">111,6 K</text>
+            <text font-weight="700" x="363" y="156" text-anchor="middle" font-family="Barlow Condensed" font-size="12.3" fill="#F4EFE2">275 kg / Sol</text>
+            <line x1="157" y1="182" x2="157" y2="246" stroke="#0A0A0A" stroke-width="4.2"/>
+            <line x1="363" y1="182" x2="363" y2="246" stroke="#E60000" stroke-width="4.2"/>
+            <text font-weight="700" x="260" y="254" text-anchor="middle" font-family="Barlow Condensed" font-size="12.3" fill="#0A0A0A">DIREKTTRANSFER ZUM RAKETENTANK</text>
+          </svg>`
+      }
+    ];
+
+    function selectModule(idx) {
+      ARES_MODULES.forEach((_, i) => {
+        const btn = document.getElementById('mod-btn-' + i);
+        if (btn) btn.classList.toggle('is-selected', i === idx);
+      });
+      const panel = document.getElementById('module-inspector-panel');
+      if (!panel) return;
+      const m = ARES_MODULES[idx];
+      const specsHtml = m.specs.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
+
+      panel.innerHTML = `
+        <div class="insp-copy">
+          <p class="kick">${m.code}</p>
+          <h3 class="ttl">${m.title}</h3>
+          <p class="sub">${m.subtitle}</p>
+          <p>${m.summary}</p>
+          <dl class="facts tabular-nums">${specsHtml}</dl>
+        </div>
+        <div class="insp-draw">${m.svg}</div>
+      `;
+    }
+
+    const BP_CHAPTERS = [
+      {
+        num: '01',
+        short: 'Physikalischer Massenhebel',
+        title: 'Das Gesetz der Raumfahrt und der 80-fache Massenhebel',
+        sections: [
+          ['1.1 Die Grenze der Ziolkowski-Raketengleichung', 'Um 1 kg Nutzlast auf der Marsoberfläche abzusetzen, müssen im erdnahen Orbit gegenwärtig 15 bis 22 kg Startmasse bereitgestellt werden. Ein einziger Starship-Rückstart vom Mars benötigt rund 1.200 t flüssigen Treibstoff. Diesen Rückflugtreibstoff von der Erde mitzuführen würde Dutzende Tankflüge im Erdorbit und Milliardenkosten pro Einzelmission erzwingen.'],
+          ['1.2 Vor-Ort-Veredelung statt Massentransport', 'Eine ARES-1 Einheit wiegt beim Start lediglich 4,85 t und erzeugt pro synodischem Marszyklus über 400 t flüssiges Methalox. Das Verhältnis von transportierter Anlagenmasse zu produziertem Treibstoff übersteigt den Faktor 80. Wir transportieren ausschließlich die katalytische Prozessanlage – die Rohstoffe liefert der Zielplanet.']
+        ]
+      },
+      {
+        num: '02',
+        short: 'Marktumfeld & Engpass',
+        title: 'Marktumfeld und das logistische Vakuum auf der Oberfläche',
+        sections: [
+          ['2.1 Wiederverwendbare Schwerlastträger', 'Mit SpaceX Starship und Blue Origin New Glenn sinken die reinen Startkosten in den Orbit um über 90 %. Damit verschiebt sich der kritische Engpass der Raumfahrt vom Raketenstart hin zur Energie- und Treibstoffversorgung am Zielort.'],
+          ['2.2 Unabhängiger Infrastrukturausrüster', 'Während zahlreiche Anbieter an Landefähren, Habitaten und Satelliten arbeiten, fehlen serienreife Großanlagen zur Treibstoffproduktion. Methalox Systems agiert als neutraler Systemlieferant schlüsselfertiger Synthesekraftwerke für staatliche und private Flottenbetreiber.']
+        ]
+      },
+      {
+        num: '03',
+        short: 'Produkt & Schutzrechte',
+        title: 'Produktarchitektur und technologische Eintrittsbarrieren',
+        sections: [
+          ['3.1 Schlüsselfertiges ARES-1 Standardmodul', 'ARES-1 ist direkt in die Lastaufnahmepunkte moderner 9-m-Frachträume integrierbar. Von der Verankerung über den Schmelzbohrvorschub bis zur Kryoverflüssigung arbeitet die Anlage vollautonom mit selbstdiagnostischer Regelung.'],
+          ['3.2 Vierfacher Patentschutz', 'Geschützt werden (1) die verschleißfreie Zeolith-Sorptionsverdichtung bei 6–8 mbar, (2) kokungsresistente Ru/Al₂O₃-Strukturkatalysatoren für > 10.000 Betriebsstunden bei 400 °C, (3) die autonome Kavernenregelung im Permafrost sowie (4) exklusive Lieferkontrakte für raumfahrtqualifizierte Pulsrohr-Kaltköpfe.']
+        ]
+      },
+      {
+        num: '04',
+        short: 'Kundensegmente',
+        title: 'Zielgruppen und Marktsegmentierung',
+        sections: [
+          ['4.1 Staatliche Raumfahrtagenturen', 'NASA, ESA und Partneragenturen fordern für bemannte Folgemissionen verifizierte Rückkehrsicherheit vor dem Abflug der Crew. Wir adressieren dieses Segment über langfristige Entwicklungs- und Qualifikationsverträge als spezialisierter Subsystemlieferant.'],
+          ['4.2 Kommerzielle Flottenbetreiber', 'Für Betreiber wiederverwendbarer Großraumschiffe bindet jedes unbetankte Schiff auf dem Mars neunstelliges Kapital. ARES-1 sichert das garantierte Rückflugfenster innerhalb einer Transferperiode.']
+        ]
+      },
+      {
+        num: '05',
+        short: 'Erlösmechanik & Margen',
+        title: 'Geschäftsmodell und Stückkosten-Degression',
+        sections: [
+          ['5.1 Systemverkauf & Telemetrieverträge', 'Richtpreis pro flugqualifizierter ARES-1 Anlage: 85 Mio. EUR zuzüglich zehnjähriger Wartungs-, Software- und Telemetrieverträge.'],
+          ['5.2 Oberflächentarif (Propellant-as-a-Service)', 'In eigenen Anlagenclustern veräußert Methalox Systems flüssigen Treibstoff ab Übergabestutzen zu 450 EUR/kg – über 80 % günstiger als Erd-Importe bei > 65 % Bruttomarge.'],
+          ['5.3 Skalierungseffekte', 'Durch modulare Serienfertigung sinken die Herstellkosten von 40 Mio. EUR (Prototyp #1) auf unter 18 Mio. EUR ab Einheit #10. Der kumulierte Treibstoffwert pro Anlage übersteigt 180 Mio. EUR.']
+        ]
+      },
+      {
+        num: '06',
+        short: 'Fertigung & Lieferkette',
+        title: 'Qualifikationsfahrplan und europäische Präzisionsfertigung',
+        sections: [
+          ['6.1 Vierstufige Technologievalidierung', 'Stufe 1: 1.000-h-Katalysator- und PEM-Dauerlauf. Stufe 2: Volltest in begehbarer Mars-Kryo-Vakuumkammer (6 mbar CO₂, −120 bis +20 °C). Stufe 3: Vibrations- und Schockqualifikation im Flugchassis. Stufe 4: Auslieferung des unbemannten Demonstrators.'],
+          ['6.2 Dual-Sourcing & Redundanz', 'Titan-Hochdruckkörper und Präzisionsventile werden mit zweifacher Lieferantenabdeckung in der Schweiz und Süddeutschland gefertigt; alle prozesskritischen Sensoren sind redundant ausgelegt.']
+        ]
+      },
+      {
+        num: '07',
+        short: 'Finanzierungsrunden',
+        title: 'Finanzierungsstrategie (120 Mio. EUR) und Ertragspfad',
+        sections: [
+          ['7.1 Gestufte Eigenkapitaltranchen', 'Seed (8 Mio. EUR): Laborprüfstände & Kernpatente. Serie A (32 Mio. EUR): industrielle Mars-Simulationskammer & Baugruppenzertifizierung. Serie B (80 Mio. EUR): Fertigung und Trägerintegration des ersten Flugmodells – ergänzt durch europäische Raumfahrt- und Dual-Use-Fördermittel.'],
+          ['7.2 Profitabilität', 'Operativer Break-Even im 5. Geschäftsjahr mit Auslieferung der zweiten kommerziellen Einheit. Zielumsatz im 7. Geschäftsjahr: > 240 Mio. EUR bei 32 % EBIT-Marge.']
+        ]
+      },
+      {
+        num: '08',
+        short: 'COSPAR & Souveränität',
+        title: 'Planetarer Schutz und geopolitische Neutralität',
+        sections: [
+          ['8.1 COSPAR-Kategorie-IV-Konformität', 'Sämtliche Schmelzsonden durchlaufen vor dem Start thermische und UV-gestützte Trockensterilisation zum vollständigen Ausschluss biologischer Kontamination subglazialer Eisschichten.'],
+          ['8.2 Schweizer Standortvorteil', 'Mit Hauptsitz in der Schweiz und europäischer Fertigungstiefe bietet Methalox Systems internationalen Raumfahrtprogrammen eine exportrechtlich verlässliche, souveräne Versorgungsplattform.']
+        ]
+      }
+    ];
+
+    let activeChapterIndex = 0;
+    let showAllChaptersMode = false;
+
+    function renderChapterHtml(ch) {
+      const blocks = ch.sections.map(([sub, text]) => `<h4>${sub}</h4><p>${text}</p>`).join('');
+
+      return `
+        <article>
+          <p class="kick">KAPITEL ${ch.num}</p>
+          <h3 class="ttl">${ch.title}</h3>
+          ${blocks}
+        </article>
+      `;
+    }
+
+    function renderBusinessplanReader() {
+      const navEl = document.getElementById('bp-chapter-nav');
+      const contentEl = document.getElementById('bp-chapter-content');
+      const toggleBtn = document.getElementById('toggle-all-chapters-btn');
+      if (!navEl || !contentEl) return;
+
+      navEl.innerHTML = BP_CHAPTERS.map((ch, idx) => `
+        <button type="button" onclick="selectChapter(${idx})" class="chapter-nav-item ${(!showAllChaptersMode && idx === activeChapterIndex) ? 'is-active' : ''}">
+          <span class="ch-num">${ch.num}</span>
+          <span>${ch.short}</span>
+        </button>
+      `).join('');
+
+      if (showAllChaptersMode) {
+        contentEl.innerHTML = BP_CHAPTERS.map(renderChapterHtml).join('');
+        if (toggleBtn) toggleBtn.textContent = 'Einzelkapitel-Ansicht aktivieren';
+      } else {
+        contentEl.innerHTML = renderChapterHtml(BP_CHAPTERS[activeChapterIndex]);
+        if (toggleBtn) toggleBtn.textContent = 'Alle 8 Kapitel untereinander öffnen';
+      }
+    }
+
+    function selectChapter(idx) {
+      activeChapterIndex = idx;
+      showAllChaptersMode = false;
+      renderBusinessplanReader();
+    }
+
+    function toggleAllChapters() {
+      showAllChaptersMode = !showAllChaptersMode;
+      renderBusinessplanReader();
+    }
+
+    function showPage(pageId, skipScroll) {
+      let resolvedId = pageId;
+      let anchorTarget = null;
+
+      if (pageId === 'page-specs') {
+        resolvedId = 'page-blueprint';
+        anchorTarget = 'specs-anchor';
+      } else if (pageId === 'page-chemistry') {
+        resolvedId = 'page-process';
+        anchorTarget = 'chemistry-anchor';
+      }
+
+      document.querySelectorAll('.page-content').forEach(p => {
+        p.classList.add('hidden');
+        p.classList.remove('block');
+      });
+
+      const target = document.getElementById(resolvedId) || document.getElementById('page-overview');
+      const finalId = target.id;
+      target.classList.remove('hidden');
+      target.classList.add('block');
+
+      try {
+        localStorage.setItem(ACTIVE_PAGE_STORAGE_KEY, finalId);
+      } catch (e) {}
+
+      if (finalId === 'page-roadmap' && window.FOUNDER_ROADMAP_APP) {
+        window.FOUNDER_ROADMAP_APP.renderProtectedRoadmap();
+      }
+
+      ['overview', 'blueprint', 'process', 'businessplan', 'roadmap'].forEach(key => {
+        ['tab-', 'mob-'].forEach(prefix => {
+          const el = document.getElementById(prefix + key);
+          if (!el) return;
+          const active = 'page-' + key === finalId;
+          el.classList.toggle('is-active', active);
+          if (active) el.setAttribute('aria-current', 'page');
+          else el.removeAttribute('aria-current');
+        });
+      });
+
+      if (anchorTarget) {
+        const anchorEl = document.getElementById(anchorTarget);
+        if (anchorEl) {
+          setTimeout(() => anchorEl.scrollIntoView({ behavior: 'smooth' }), 40);
+          return;
+        }
+      }
+
+      if (!skipScroll) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', function () {
+      selectModule(0);
+      renderBusinessplanReader();
+      try {
+        const urlPage = new URLSearchParams(window.location.search).get('page');
+        if (urlPage && document.getElementById('page-' + urlPage)) {
+          showPage('page-' + urlPage, true);
+          return;
+        }
+        const savedPage = localStorage.getItem(ACTIVE_PAGE_STORAGE_KEY);
+        if (savedPage) {
+          showPage(savedPage, true);
+        }
+      } catch (e) {}
+    });
+  </script>
+</body>
+</html>

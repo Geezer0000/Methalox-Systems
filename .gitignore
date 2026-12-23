@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+node_modules/
+
+Methalox Systems/
+
+# Interne Inhalte und Passwörter nie veröffentlichen
+passwort*.txt
+*.key
+.env*
+tresor-quellen/
+methalox-founder-*.json
