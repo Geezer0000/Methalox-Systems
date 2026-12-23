@@ -2,7 +2,7 @@
 chcp 65001 >nul
 cd /d "%~dp0"
 echo ============================================================================
-echo METHALOX SYSTEMS AG — GITHUB CLOUD-SYNC (PC ^& LAPTOP)
+echo METHALOX SYSTEMS — GITHUB CLOUD-SYNC (PC ^& LAPTOP)
 echo ============================================================================
 set "GIT_EXE=git"
 if exist "%LOCALAPPDATA%\GitHubDesktop\app-3.6.11\resources\app\git\cmd\git.exe" (
