@@ -222,7 +222,7 @@ body::after { content: ''; position: fixed; inset: 0; z-index: 200; pointer-even
 .hero .pic img, .page-head .pic img, .gate .pic img { position: absolute; inset: 0; }
 .gate .pic img { object-position: 70% 100%; }
 .gate .copy { padding: 2.5rem var(--pad) 3rem clamp(1.5rem, 3vw, 3.5rem); align-self: center; }
-.gate .slogan { font-size: clamp(3rem, 7vw, 7rem); margin: .1em 0 .35em; }
+.gate .slogan { font-size: clamp(3rem, 7vw, 7rem); line-height: 1.2; margin: .1em 0 .35em; }
 .gate-box { max-width: 38rem; }
 .gate-box p { margin: 0; }
 .gate-box code { font-family: var(--mono); }
