@@ -56,9 +56,9 @@ body::after { content: ''; position: fixed; inset: 0; z-index: 200; pointer-even
 
 /* Hero */
 .pic { overflow: hidden; background: var(--paper); }
-.pic img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.pic img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
 .hero { display: grid; grid-template-columns: 1fr 1fr; border-bottom: var(--line); min-height: calc(100svh - var(--head)); }
-.hero .pic img { object-position: 50% 100%; }
+.hero .pic img { object-position: 50% 66%; }
 .hero .copy { padding: 2rem var(--pad) 2.25rem clamp(1.5rem, 3vw, 3.5rem); display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; min-width: 0; }
 .hero .slogan { font-size: min(10.4vw, 17.5svh); line-height: 1; }
 .hero .sub { font-size: clamp(1.5rem, 2.5vw, 2.5rem); line-height: 1.1; }
@@ -97,7 +97,7 @@ body::after { content: ''; position: fixed; inset: 0; z-index: 200; pointer-even
 .modul { display: flex; flex-direction: column; border-bottom: var(--line); min-width: 0; }
 .modul + .modul:not(.wide) { border-left: var(--line); }
 .modul header { background: var(--ink); color: var(--paper); font: 700 1.0625rem/1.35 var(--mono); padding: .9rem 1.25rem .9rem var(--pad); display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-.modul .art { display: block; width: 100%; height: 32.5vw; border-bottom: var(--line); }
+.modul .art { display: block; width: 100%; object-fit: cover; height: 32.5vw; border-bottom: var(--line); }
 .modul .copy { padding: 2rem var(--pad) 2.5rem; display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; flex: 1; }
 .modul p { margin: 0 0 auto; max-width: 38em; }
 .modul .btn { margin-top: .5rem; }
@@ -131,7 +131,7 @@ body::after { content: ''; position: fixed; inset: 0; z-index: 200; pointer-even
 .duo p { margin: 0; }
 
 /* Plakate */
-.gallery { display: grid; grid-template-columns: repeat(5, 1fr); }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); }
 .gallery a { display: flex; flex-direction: column; color: var(--ink); background: var(--paper); text-decoration: none; }
 .gallery a { border-left: var(--line); }
 .gallery a:first-child { border-left-color: var(--paper); }
@@ -222,7 +222,7 @@ body::after { content: ''; position: fixed; inset: 0; z-index: 200; pointer-even
 .hero .pic img, .page-head .pic img, .gate .pic img { position: absolute; inset: 0; }
 .gate .pic img { object-position: 70% 100%; }
 .gate .copy { padding: 2.5rem var(--pad) 3rem clamp(1.5rem, 3vw, 3.5rem); align-self: center; }
-.gate .slogan { font-size: clamp(3rem, 7vw, 7rem); margin: .1em 0 .35em; }
+.gate .slogan { font-size: clamp(3rem, 7vw, 7rem); line-height: 1.2; margin: .1em 0 .35em; }
 .gate-box { max-width: 38rem; }
 .gate-box p { margin: 0; }
 .gate-box code { font-family: var(--mono); }
@@ -390,9 +390,9 @@ footer .slogan { font-size: clamp(3rem, 11.2vw, 13rem); line-height: 1.04; paddi
   .telemetry dl > div { grid-column: span 2; }
   .telemetry dl > div:nth-child(n+4) { grid-column: span 3; border-top: 2px solid var(--paper); }
   .telemetry dl > div:nth-child(4) { border-left: 0; padding-left: var(--pad); }
-  .gallery { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 300px; overflow-x: auto; }
 }
 @media (max-width: 859px) {
+  .gallery { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 300px; overflow-x: auto; }
   .hero, .page-head, .gate, .module, .modul.wide, .duo, .lever, .cols3, .reader, #module-inspector-panel { grid-template-columns: minmax(0, 1fr); }
   .hero, .page-head { height: auto; min-height: 0; max-height: none; }
   .hero .pic, .page-head .pic, .gate .pic { border-right: 0; border-bottom: var(--line); aspect-ratio: 1 / 1; }
