@@ -7,7 +7,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>METHALOX SYSTEMS — ARES-1 Mars-Syntheseanlage</title>
   <meta name="description" content="Methalox Systems entwickelt schlüsselfertige ARES-1 Syntheseanlagen zur autonomen Gewinnung von flüssigem Methan (LCH₄) und Sauerstoff (LOX) auf der Marsoberfläche.">
-  <link rel="stylesheet" href="assets/site.css?v=23">
+  <link rel="stylesheet" href="assets/site.css?v=24">
   <link rel="stylesheet" href="assets/tailwind.css?v=1">
 </head>
 <body>
@@ -27,15 +27,43 @@
 
     <section id="page-overview" class="page-content block">
 
-      <!-- HERO -->
-      <div class="hero">
-        <div class="pic"><img class="" src="assets/art/hero.webp" width="1600" height="1840" alt=""></div>
-        <div class="copy">
-          <p class="kick">Schweizer Raumfahrt-Infrastruktur <svg class="cross" viewBox="0 0 32 32" role="img" aria-label="Schweizerkreuz"><path fill="#E60000" d="M0 0h32v32H0z"/><path fill="#F4EFE2" d="M13 6h6v7h7v6h-7v7h-6v-7H6v-6h7z"/></svg></p>
-          <h1><span class="slogan">Treibstoff aus dem Mars.</span></h1>
-          <p class="sub">Methan &amp; Sauerstoff aus Boden und Atmosphäre.</p>
-          <p class="lead">ARES-1 · Mars Syntheseanlage. Rückflugtreibstoff aus subglazialem Eis und Marsatmosphäre — autonom erzeugt vor Ort.</p>
-          <div class="cta"><button type="button" class="btn" onclick="showPage('page-specs')">Technische Daten</button><button type="button" class="btn sec" onclick="showPage('page-businessplan')">Kapitalplan</button></div>
+      <!-- 3D-BÜHNE: ROVER-FAHRT ÜBER DAS GELÄNDE (assets/mars.js) -->
+      <div class="mars" id="mars" data-sektor="1">
+        <div class="mars-view">
+          <canvas id="mars-canvas" aria-hidden="true"></canvas>
+          <div class="mars-shade" aria-hidden="true"></div>
+
+          <div class="mars-ch mars-hero" data-from="0" data-to=".115">
+            <div class="mars-txt"><h1 class="slogan">Treibstoff <br>aus dem <br>Mars.</h1></div>
+            <p class="mars-note mars-txt">Schweizer Raumfahrt-Infrastruktur. ARES-1 macht aus Marseis und Marsluft den Treibstoff für den Rückflug.</p>
+          </div>
+          <div class="mars-ch" data-from=".135" data-to=".25"><div class="mars-txt">
+            <h2 class="slogan">Was steckt <br>da drin?</h2>
+            <p>Eis und Luft gehen rein. Treibstoff kommt raus. Der Rest ist unter Verschluss.</p>
+          </div></div>
+          <div class="mars-ch" data-from=".345" data-to=".52"><div class="mars-txt">
+            <h2 class="slogan">Erst prüfen. <br>Dann fliegen.</h2>
+            <p>Am Prüfstand muss der Prozess zuerst am Boden bestehen.</p>
+            <button type="button" class="btn" onclick="marsZiel('rig')">Prüfstand öffnen</button>
+          </div></div>
+          <div class="mars-ch" data-from=".585" data-to=".765"><div class="mars-txt">
+            <h2 class="slogan">Tanken für <br>den Heimweg.</h2>
+            <p>Zielwerte je Anlage und Marstag: 275&nbsp;kg Methan und 975&nbsp;kg Sauerstoff.</p>
+            <button type="button" class="btn" onclick="marsZiel('ares')">ARES-1 öffnen</button>
+          </div></div>
+          <div class="mars-ch" data-from=".90" data-to="1"><div class="mars-txt">
+            <h2 class="slogan">Der <br>Gesamtplan.</h2>
+            <p>Vier Sektoren, eine Strecke. Modelle und CAD-Dateien liegen im geschützten Founder-Bereich.</p>
+            <div class="cta"><button type="button" class="btn" onclick="marsZiel('modelle')">Modelle</button><button type="button" class="btn sec" onclick="marsZiel('cad')">CAD-Dateien</button><button type="button" class="btn sec" onclick="showPage('page-roadmap')">Founder</button></div>
+          </div></div>
+
+          <div id="mars-tag" aria-hidden="true"><b></b><span></span><i></i></div>
+          <dl class="mars-tel" aria-hidden="true"><div><dt>AZ</dt><dd id="mars-az">000.0</dd></div><div><dt>EL</dt><dd id="mars-el">+00.0</dd></div><div><dt>X</dt><dd id="mars-x">+000.0</dd></div><div><dt>Y</dt><dd id="mars-y">+000.0</dd></div></dl>
+          <button type="button" id="mars-sound" aria-pressed="false">AUDIO: <b>OFF</b></button>
+          <nav class="mars-rail" aria-label="Sektoren">
+            <div class="mars-track" aria-hidden="true"><i id="mars-bar"></i></div>
+            <button type="button" data-at="0"><b>01</b> <span>Blackbox</span></button><button type="button" data-at=".44"><b>02</b> <span>Prüfstand</span></button><button type="button" data-at=".67"><b>03</b> <span>Startfeld</span></button><button type="button" data-at="1"><b>04</b> <span>Gesamtplan</span></button>
+          </nav>
         </div>
       </div>
 
@@ -456,6 +484,7 @@
           <h2 class="slogan">Nur für Gründer</h2>
           <div class="gate-box">
             <p>Dieser Bereich ist verschlüsselt.</p>
+            <p id="founder-ziel" class="hidden" role="status"></p>
             <form onsubmit="event.preventDefault(); if (window.FOUNDER_ROADMAP_APP) { window.FOUNDER_ROADMAP_APP.handleLoginSubmit(event); } return false;">
               <label for="founder-password-input">Passwort</label>
               <input id="founder-password-input" type="password" autocomplete="current-password" required />
@@ -477,6 +506,7 @@
   </footer>
 
   <!-- FOUNDER-LOGIN UND VERSCHLÜSSELTER INHALT -->
+  <script src="assets/mars.js?v=1" defer></script>
   <script src="data/tresor.js?v=2"></script>
   <script src="config/founderAuth.js?v=3"></script>
 
@@ -774,6 +804,32 @@
       showAllChaptersMode = !showAllChaptersMode;
       renderBusinessplanReader();
     }
+
+    /* Sprung aus der 3D-Szene in den Founder-Bereich. Ist er noch gesperrt, geht es nach dem Login dorthin. */
+    let marsOffen = null;
+    const MARS_ZIELE = { rig: 'Prüfstand', ares: 'ARES-1', modelle: 'Modelle', cad: 'CAD-Dateien' };
+    function marsZiel(id) {
+      marsOffen = id;
+      showPage('page-roadmap', true);
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      marsWeiter();
+    }
+    function marsWeiter() {
+      const note = document.getElementById('founder-ziel');
+      if (note) {
+        note.classList.toggle('hidden', !marsOffen);
+        note.textContent = marsOffen ? 'Nach dem Entsperren öffnet sich: ' + MARS_ZIELE[marsOffen] : '';
+      }
+      const tab = document.getElementById('fo-tab-modelle');
+      if (!marsOffen || !tab) return;
+      const id = marsOffen;
+      marsOffen = null;
+      tab.click();
+      if (id === 'rig' || id === 'ares') document.getElementById('mo-m-' + id)?.click();
+      if (id === 'cad') document.querySelector('[data-mo-laden]')?.closest('section')?.scrollIntoView({ block: 'start', behavior: 'instant' });
+    }
+    new MutationObserver(() => { if (marsOffen) setTimeout(marsWeiter, 0); }).observe(document.getElementById('roadmap-protected-mount'), { childList: true });
+    ['tab-', 'mob-'].forEach(p => ['overview', 'blueprint', 'process', 'businessplan', 'roadmap'].forEach(k => document.getElementById(p + k)?.addEventListener('click', () => { marsOffen = null; marsWeiter(); })));
 
     function showPage(pageId, skipScroll) {
       let resolvedId = pageId;
